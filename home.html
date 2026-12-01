@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Backoffice - Proyectos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="barra">
+    <h1>Mis proyectos</h1>
+    <button id="btnCerrarSesion" type="button">Cerrar sesión</button>
+  </header>
+  <main class="contenido">
+    <section class="caja">
+      <h2 id="tituloFormulario">Agregar proyecto</h2>
+      <form id="formProyecto">
+        <label for="title">Nombre del proyecto</label>
+        <input type="text" id="title" required>
+        <label for="description">Descripción</label>
+        <textarea id="description" required></textarea>
+        <label for="technologies">Tecnologías (separadas por coma)</label>
+        <input type="text" id="technologies" placeholder="HTML, CSS, JavaScript">
+        <label for="repository">URL del repositorio</label>
+        <input type="url" id="repository" placeholder="https://github.com/...">
+        <div class="acciones">
+          <button type="submit" id="btnGuardar">Agregar proyecto</button>
+          <button type="button" id="btnCancelar" class="secundario oculto">Cancelar edición</button>
+        </div>
+      </form>
+      <p id="mensaje"></p>
+    </section>
+    <section>
+      <h2>Proyectos registrados</h2>
+      <div id="listaProyectos" class="proyectos"></div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

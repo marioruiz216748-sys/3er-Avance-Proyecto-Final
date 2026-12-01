@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Backoffice - Registro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="contenedor">
+    <section class="caja">
+      <h1>Crear cuenta</h1>
+      <form id="formRegistro">
+        <label for="name">Nombre completo</label>
+        <input type="text" id="name" required minlength="6">
+        <label for="email">Correo electrónico</label>
+        <input type="email" id="email" required>
+        <label for="itsonId">Matrícula ITSON</label>
+        <input type="text" id="itsonId" required pattern="[0-9]{6}" maxlength="6">
+        <label for="password">Contraseña</label>
+        <input type="password" id="password" required minlength="6">
+        <button type="submit">Registrarme</button>
+      </form>
+      <p id="mensaje"></p>
+      <p>¿Ya tienes cuenta? <a href="index.html">Inicia sesión</a></p>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
